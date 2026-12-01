@@ -1,0 +1,24 @@
+# Archivos compilados
+target/
+*.class
+
+# Configuracion local de Eclipse
+.settings/
+.classpath
+.project
+
+# Partidas e historial
+datos/
+datos_backup/
+*.dat
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Copias de seguridad
+*.zip
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
