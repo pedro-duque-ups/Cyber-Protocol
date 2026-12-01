@@ -238,12 +238,7 @@ Asignatura: Programación Orientada a Objetos.
 
 Proyecto final: Buscaminas con arquitectura MVC.
 
-### Integrantes
 
-- Integrante 1
-- Integrante 2
-- Integrante 3
-- Integrante 4
 
 ## Conclusión
 
